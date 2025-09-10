@@ -20,7 +20,7 @@ A powerful command-line tool for analyzing NuGet packages and .NET assemblies us
 
 ### Clone and Build
 ```bash
-git clone https://github.com/YOUR_USERNAME/PackageAnalyzer.git
+git clone https://github.com/sojohnnysaid/PackageAnalyzer.git
 cd PackageAnalyzer
 dotnet build
 ```
@@ -141,7 +141,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ### Development Setup
 ```bash
-git clone https://github.com/YOUR_USERNAME/PackageAnalyzer.git
+git clone https://github.com/sojohnnysaid/PackageAnalyzer.git
 cd PackageAnalyzer
 dotnet restore
 dotnet build
